@@ -2,7 +2,6 @@
 #include <math.h>
 
 int main() {
-    // 16
     double x, eps;
     scanf("%lf %lf", &x, &eps);
     double sum = 0.0, term = 1.0;

@@ -1,7 +1,6 @@
 #include <stdio.h>
 
 int main() {
-    // 9
     int n;
     scanf("%d", &n);
     double v0 = 1.0, v1 = 0.3, v;

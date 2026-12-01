@@ -1,7 +1,6 @@
 #include <stdio.h>
 
 int main() {
-    // 22
     int n, prev, curr, next, count = 0;
     scanf("%d", &n);
     if (n >= 1) scanf("%d", &prev);

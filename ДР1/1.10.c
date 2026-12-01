@@ -1,7 +1,6 @@
 #include <stdio.h>
 
 int main() {
-    // 10
     int x1 = 1, x2 = 2, x3 = 3, x4 = 4, x5 = 5;
     double y1 = 3.0, y2 = 1.0, y3 = 5.0, y4 = 4.0, y5 = 2.1;
 

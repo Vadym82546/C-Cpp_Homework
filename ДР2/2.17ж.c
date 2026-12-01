@@ -11,7 +11,6 @@ double invsqrt_derivative(double x, double a) {
 }
 
 int main() {
-    // 17
     double x, a;
     scanf("%lf %lf", &x, &a);
     printf("%g %g\n", invsqrt(x, a), invsqrt_derivative(x, a));

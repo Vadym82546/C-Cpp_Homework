@@ -2,7 +2,6 @@
 #include <math.h>
 
 int main() {
-    // 16
     int x1 = 1, x2 = 2, x3 = 3, x4 = 4, x5 = 5;
     double y1, y2, y3, y4, y5;
 

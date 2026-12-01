@@ -10,7 +10,6 @@ double eReLu_derivative(double a, double x) {
 }
 
 int main() {
-    // 23
     double a, x;
     scanf("%lf %lf", &a, &x);
     printf("%g %g\n", eReLu(a, x), eReLu_derivative(a, x));

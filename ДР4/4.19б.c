@@ -1,7 +1,6 @@
 #include <stdio.h>
 
 int main() {
-    // 19
     int n;
     scanf("%d", &n);
     double p = 1.0;

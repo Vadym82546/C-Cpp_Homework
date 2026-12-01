@@ -17,7 +17,6 @@ double height(double a, double b, double c) {
 }
 
 int main() {
-    // 8
     double a, b, c;
     scanf("%lf %lf %lf", &a, &b, &c);
     printf("%g %g %g\n", median(a, b, c), median(b, a, c), median(c, a, b));
